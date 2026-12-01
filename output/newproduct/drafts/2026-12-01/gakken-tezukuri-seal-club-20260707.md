@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-01T17:39:55.778Z"
+wpPostUrl: "https://www.seal-search.com/character/gakken-tezukuri-seal-club-20260707/"
+wpPostId: 23705
+posted: true
 type: newproduct
 status: draft
 title: "【7/7発売】てづくりシールクラブ - Gakkenぷっくり付録"
