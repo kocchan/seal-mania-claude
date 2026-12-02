@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-02T22:57:12.341Z"
+wpPostUrl: "https://www.seal-search.com/character/shueisha-dragonball-sealwafer-10th-book-20261019/"
+wpPostId: 23706
+posted: true
 type: newproduct
 status: draft
 title: "【10/19発売】超戦士シールウエハース10周年ブック"
