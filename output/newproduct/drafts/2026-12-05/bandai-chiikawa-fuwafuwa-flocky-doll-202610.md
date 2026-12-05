@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-05T09:23:57.153Z"
+wpPostUrl: "https://www.seal-search.com/character/bandai-chiikawa-fuwafuwa-flocky-doll-202610/"
+wpPostId: 23707
+posted: true
 type: newproduct
 status: draft
 title: "【10月第5週発売】ちいかわ ふわふわフロッキードール"

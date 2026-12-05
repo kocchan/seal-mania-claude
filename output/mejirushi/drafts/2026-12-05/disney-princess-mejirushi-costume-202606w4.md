@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-05T09:24:08.789Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/disney-princess-mejirushi-costume-202606w4/"
+wpPostId: 23710
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【6月第4週発売】ディズニープリンセス コスチュームめじるし"
