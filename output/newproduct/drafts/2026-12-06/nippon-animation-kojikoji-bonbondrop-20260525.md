@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-06T09:04:26.521Z"
+wpPostUrl: "https://www.seal-search.com/character/nippon-animation-kojikoji-bonbondrop-20260525/"
+wpPostId: 23711
+posted: true
 type: newproduct
 status: draft
 title: "【5/25発売】コジコジ ボンボンドロップシール全2種"

@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-06T09:04:39.909Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/ojarumaru-mejirushi-accessory-reissue-202609w2/"
+wpPostId: 23714
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月第2週再販】おじゃる丸 めじるしアクセサリー"
