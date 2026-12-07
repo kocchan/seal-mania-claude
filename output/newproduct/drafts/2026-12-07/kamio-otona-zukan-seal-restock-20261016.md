@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-07T10:05:41.102Z"
+wpPostUrl: "https://www.seal-search.com/character/kamio-otona-zukan-seal-restock-20261016/"
+wpPostId: 23715
+posted: true
 type: newproduct
 status: draft
 title: "【10/16再入荷】大人の図鑑シール 6テーマ各330円"
