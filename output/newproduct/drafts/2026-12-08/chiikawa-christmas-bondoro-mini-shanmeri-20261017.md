@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-08T12:00:06.794Z"
+wpPostUrl: "https://www.seal-search.com/character/chiikawa-christmas-bondoro-mini-shanmeri-20261017/"
+wpPostId: 23716
+posted: true
 type: newproduct
 status: draft
 title: "【10/17〜順次】ちいかわ ボンドロミニ＆クリスマス新商品"

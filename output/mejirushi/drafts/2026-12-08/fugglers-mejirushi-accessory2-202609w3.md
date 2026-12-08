@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-08T12:00:28.545Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/fugglers-mejirushi-accessory2-202609w3/"
+wpPostId: 23719
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月第3週発売】ファグラー めじるしアクセサリー2"
