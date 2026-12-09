@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-09T13:04:12.326Z"
+wpPostUrl: "https://www.seal-search.com/character/movic-chocoball-kyorochan-pukupeta-20260906/"
+wpPostId: 23720
+posted: true
 type: newproduct
 status: draft
 title: "【9/6頃発売】チョコボール ぷくぺた 我が町キョロちゃん"
