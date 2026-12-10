@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-10T15:34:58.570Z"
+wpPostUrl: "https://www.seal-search.com/character/bandai-obungu-osozai-mascot-202610/"
+wpPostId: 23721
+posted: true
 type: newproduct
 status: draft
 title: "【10月第2週発売】お文具といっしょ お惣菜マスコット"
