@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-12T15:45:44.886Z"
+wpPostUrl: "https://www.seal-search.com/character/nameko-bonbondrop-15th-popup-20261002/"
+wpPostId: 23722
+posted: true
 type: newproduct
 status: draft
 title: "【10/2発売】なめこボンボンドロップシール全4種"
