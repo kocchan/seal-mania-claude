@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-19T06:37:22.033Z"
+wpPostUrl: "https://www.seal-search.com/character/onepiece-base-shop-bonbondrop-20261211/"
+wpPostId: 23722
+posted: true
 type: newproduct
 status: draft
 title: "【12/11発売】ワンピースBASE SHOP限定ボンドロ"

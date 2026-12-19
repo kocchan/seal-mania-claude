@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-19T06:37:29.745Z"
+wpPostUrl: "https://www.seal-search.com/character/perfectworld-disney-shakashaka-seal-202605/"
+wpPostId: 23723
+posted: true
 type: newproduct
 status: draft
 title: "【本店限定】ディズニー シャカシャカシール 猫2種"
