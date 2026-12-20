@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-20T06:46:39.903Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/peanuts-korokoro-snoopy-marble-charm-202609/"
+wpPostId: 23725
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月中旬発売】スヌーピー マーブルアクリルチャーム全8種"
