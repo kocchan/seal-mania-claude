@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-21T07:31:58.944Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/tomie-mejirushi-assort-collection-202609/"
+wpPostId: 23729
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月第1週発売】富江 ふらっとめじるしアクセサリー入りガチャ"

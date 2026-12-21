@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-21T07:31:41.719Z"
+wpPostUrl: "https://www.seal-search.com/character/yamazakipan-sealbook-20260728/"
+wpPostId: 23726
+posted: true
 type: newproduct
 status: draft
 title: "【7/28発売】ヤマザキパン シールBOOK 立体シール132枚"
