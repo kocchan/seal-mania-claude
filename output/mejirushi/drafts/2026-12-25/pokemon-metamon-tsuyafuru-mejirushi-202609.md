@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-25T07:50:07.389Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/pokemon-metamon-tsuyafuru-mejirushi-202609/"
+wpPostId: 23733
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月第3週発売】ポケモン メタモンのめじるしガチャ全5種"

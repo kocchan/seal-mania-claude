@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-25T07:49:51.274Z"
+wpPostUrl: "https://www.seal-search.com/character/chiikawa-calendar-miniseal-20261009/"
+wpPostId: 23730
+posted: true
 type: newproduct
 status: draft
 title: "【10/9発売】ちいかわ卓上カレンダー2027 ミニシール付き"
