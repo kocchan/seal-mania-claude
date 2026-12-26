@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-26T07:30:21.889Z"
+wpPostUrl: "https://www.seal-search.com/character/nitori-pukkuri-neko-seal-202610/"
+wpPostId: 23734
+posted: true
 type: newproduct
 status: draft
 title: "【10月値下げ】ニトリ ぷっくり猫シールが399円に"

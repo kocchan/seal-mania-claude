@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-26T07:30:43.308Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/clinoppe-dancing-mejirushi-202612/"
+wpPostId: 23737
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【12月中旬発売】踊り子クリノッペ めじるしガチャ全6種"
