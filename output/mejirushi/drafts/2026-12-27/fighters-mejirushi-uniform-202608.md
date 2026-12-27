@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-27T07:29:59.711Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/fighters-mejirushi-uniform-202608/"
+wpPostId: 23741
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【8月下旬発売】日本ハム めじるしチャーム ユニフォーム全10種"

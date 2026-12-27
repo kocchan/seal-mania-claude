@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-27T07:29:33.043Z"
+wpPostUrl: "https://www.seal-search.com/character/kobitodukan-bonbondrop-bangs-clip-202609/"
+wpPostId: 23738
+posted: true
 type: newproduct
 status: draft
 title: "【9月下旬発売】こびとづかん ボンドロ前髪クリップ4柄"
