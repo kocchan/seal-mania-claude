@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-28T08:28:22.723Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/tokimemo-gs-seria-mejirushi-acrylic-202609/"
+wpPostId: 23745
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【9月中旬発売】ときメモGS×セリア めじるしチャーム"

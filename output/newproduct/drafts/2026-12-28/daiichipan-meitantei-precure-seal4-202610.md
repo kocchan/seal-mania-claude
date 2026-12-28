@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-28T08:28:02.867Z"
+wpPostUrl: "https://www.seal-search.com/character/daiichipan-meitantei-precure-seal4-202610/"
+wpPostId: 23742
+posted: true
 type: newproduct
 status: draft
 title: "【10月公開】名探偵プリキュア！パン シール第4弾は全9種"
