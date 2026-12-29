@@ -1,4 +1,8 @@
 ---
+postedAt: "2026-12-29T08:35:01.291Z"
+wpPostUrl: "https://www.seal-search.com/character/jojo-nifolmeshon10-sealwafers-20261221/"
+wpPostId: 23746
+posted: true
 type: newproduct
 status: draft
 title: "【12/21発売】ジョジョ にふぉるめーしょん第10弾"

@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-29T08:35:21.789Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/rilakkuma-kentei-mejirushi-acrylic-20261113/"
+wpPostId: 23749
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【11/13発売】リラックマ検定記念 めじるしチャーム"
