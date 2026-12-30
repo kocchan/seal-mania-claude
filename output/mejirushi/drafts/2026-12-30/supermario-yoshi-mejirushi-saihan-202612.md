@@ -1,4 +1,9 @@
 ---
+postedAt: "2026-12-30T08:09:28.015Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/supermario-yoshi-mejirushi-saihan-202612/"
+wpPostId: 23751
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【12月第4週再販】ヨッシー めじるしアクセサリー全10種"
