@@ -1,4 +1,9 @@
 ---
+postedAt: "2027-01-02T07:59:08.304Z"
+wpPostUrl: "https://www.seal-search.com/mejirushi/mellchan-mejirushi-mycharm-202612/"
+wpPostId: 23753
+posted: true
+imageGenerated: true
 type: mejirushi
 status: draft
 title: "【12月発売】メルちゃん めじるしマイチャーム全5種"
